@@ -53,10 +53,14 @@ export function extractiveAnswer(query, rankedChunks, { maxSentences = 4 } = {})
   candidates.sort((a, b) => b.score - a.score);
   const picked = [];
   const seenChunk = new Map();
+  const seenSentence = new Set();
   for (const c of candidates) {
     if (picked.length >= maxSentences) break;
+    const key = c.sentence.replace(/\s+/g, " ").trim().toLowerCase();
+    if (seenSentence.has(key)) continue; // skip duplicate sentences across chunks
     const n = seenChunk.get(c.chunk.id) || 0;
     if (n >= 2) continue; // at most 2 sentences per source
+    seenSentence.add(key);
     seenChunk.set(c.chunk.id, n + 1);
     picked.push(c);
   }
