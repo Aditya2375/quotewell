@@ -1,0 +1,2727 @@
+{
+ "n": 50,
+ "summary": {
+  "bm25": {
+   "recall@1": 0.74,
+   "recall@5": 0.9,
+   "mrr": 0.82
+  },
+  "dense": {
+   "recall@1": 0.78,
+   "recall@5": 0.98,
+   "mrr": 0.878
+  },
+  "hybrid": {
+   "recall@1": 0.88,
+   "recall@5": 1,
+   "mrr": 0.932
+  },
+  "rerank": {
+   "recall@1": 0.82,
+   "recall@5": 1,
+   "mrr": 0.886
+  }
+ },
+ "rows": [
+  {
+   "q": "How do I run background tasks after returning a response?",
+   "relevant": [
+    "tutorial/background-tasks"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/background-tasks",
+     "tutorial/middleware",
+     "tutorial/background-tasks",
+     "tutorial/background-tasks",
+     "tutorial/background-tasks"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/background-tasks",
+     "tutorial/background-tasks",
+     "tutorial/background-tasks",
+     "tutorial/background-tasks",
+     "tutorial/background-tasks"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/background-tasks",
+     "tutorial/background-tasks",
+     "tutorial/background-tasks",
+     "tutorial/background-tasks",
+     "tutorial/background-tasks"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/background-tasks",
+     "tutorial/background-tasks",
+     "tutorial/background-tasks",
+     "tutorial/middleware",
+     "tutorial/background-tasks"
+    ]
+   }
+  },
+  {
+   "q": "How do I structure a FastAPI app across multiple files with routers?",
+   "relevant": [
+    "tutorial/bigger-applications"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications",
+     "tutorial/bigger-applications"
+    ]
+   }
+  },
+  {
+   "q": "How do I add validation constraints to a request body field?",
+   "relevant": [
+    "tutorial/body-fields"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-fields",
+     "tutorial/handling-errors",
+     "advanced/openapi-callbacks",
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.25,
+    "top5": [
+     "tutorial/handling-errors",
+     "tutorial/handling-errors",
+     "tutorial/body",
+     "tutorial/body-fields",
+     "tutorial/handling-errors"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-fields",
+     "tutorial/body-multiple-params",
+     "tutorial/handling-errors",
+     "tutorial/handling-errors",
+     "tutorial/handling-errors"
+    ]
+   },
+   "rerank": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.333,
+    "top5": [
+     "tutorial/body-multiple-params",
+     "tutorial/handling-errors",
+     "tutorial/body-fields",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration"
+    ]
+   }
+  },
+  {
+   "q": "How do I mix body, path and query parameters in one endpoint?",
+   "relevant": [
+    "tutorial/body-multiple-params"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "tutorial/query-params-str-validations"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "tutorial/header-params",
+     "tutorial/first-steps",
+     "tutorial/cookie-params"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "tutorial/first-steps",
+     "tutorial/body-multiple-params",
+     "tutorial/body"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params"
+    ]
+   }
+  },
+  {
+   "q": "How do I define nested Pydantic models for a request body?",
+   "relevant": [
+    "tutorial/body-nested-models"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-nested-models",
+     "tutorial/body-nested-models",
+     "tutorial/body-nested-models",
+     "tutorial/body-nested-models",
+     "tutorial/body-nested-models"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/body",
+     "tutorial/body-nested-models",
+     "tutorial/body",
+     "tutorial/body-nested-models",
+     "tutorial/body-fields"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-nested-models",
+     "tutorial/body-nested-models",
+     "tutorial/body-nested-models",
+     "tutorial/body",
+     "tutorial/body-nested-models"
+    ]
+   },
+   "rerank": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.2,
+    "top5": [
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/body",
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/body",
+     "tutorial/body-nested-models"
+    ]
+   }
+  },
+  {
+   "q": "How do I partially update a stored item with PATCH?",
+   "relevant": [
+    "tutorial/body-updates"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates",
+     "tutorial/body-updates"
+    ]
+   }
+  },
+  {
+   "q": "What is a request body and how do I declare one?",
+   "relevant": [
+    "tutorial/body"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 0,
+    "mrr": 0.111,
+    "top5": [
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "tutorial/background-tasks",
+     "tutorial/index",
+     "tutorial/body-multiple-params"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/body-multiple-params",
+     "tutorial/body",
+     "tutorial/body",
+     "tutorial/schema-extra-example",
+     "tutorial/body-multiple-params"
+    ]
+   },
+   "hybrid": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/body-multiple-params",
+     "tutorial/body",
+     "tutorial/schema-extra-example",
+     "tutorial/request-files",
+     "tutorial/response-status-code"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/body",
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params"
+    ]
+   }
+  },
+  {
+   "q": "How do I forbid extra cookie parameters with a model?",
+   "relevant": [
+    "tutorial/cookie-param-models"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-params",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-param-models"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cookie-param-models",
+     "tutorial/header-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/query-param-models",
+     "tutorial/cookie-param-models"
+    ]
+   }
+  },
+  {
+   "q": "How do I read cookies in a path operation?",
+   "relevant": [
+    "tutorial/cookie-params"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 0,
+    "mrr": 0.091,
+    "top5": [
+     "tutorial/testing",
+     "tutorial/cookie-param-models",
+     "advanced/response-headers",
+     "tutorial/cookie-param-models",
+     "tutorial/background-tasks"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cookie-params",
+     "tutorial/cookie-params",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-params",
+     "tutorial/cookie-params"
+    ]
+   },
+   "hybrid": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.333,
+    "top5": [
+     "tutorial/cookie-param-models",
+     "tutorial/testing",
+     "tutorial/cookie-params",
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-params"
+    ]
+   },
+   "rerank": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/cookie-param-models",
+     "tutorial/cookie-params",
+     "advanced/response-headers",
+     "tutorial/cookie-params",
+     "tutorial/path-operation-configuration"
+    ]
+   }
+  },
+  {
+   "q": "How do I enable CORS for a frontend on another domain?",
+   "relevant": [
+    "tutorial/cors"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cors",
+     "tutorial/cors",
+     "tutorial/cors",
+     "advanced/middleware",
+     "tutorial/cors"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cors",
+     "tutorial/cors",
+     "tutorial/cors",
+     "tutorial/cors",
+     "advanced/middleware"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cors",
+     "tutorial/cors",
+     "advanced/middleware",
+     "tutorial/cors",
+     "tutorial/cors"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cors",
+     "tutorial/cors",
+     "advanced/response-headers",
+     "tutorial/cors",
+     "tutorial/cors"
+    ]
+   }
+  },
+  {
+   "q": "How can I debug my FastAPI application in an editor?",
+   "relevant": [
+    "tutorial/debugging"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/debugging",
+     "advanced/middleware",
+     "tutorial/response-model",
+     "advanced/settings",
+     "tutorial/testing"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/first-steps",
+     "tutorial/debugging",
+     "tutorial/first-steps",
+     "tutorial/first-steps",
+     "tutorial/index"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/debugging",
+     "tutorial/debugging",
+     "tutorial/first-steps",
+     "advanced/middleware",
+     "tutorial/first-steps"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/debugging",
+     "tutorial/debugging",
+     "tutorial/first-steps",
+     "tutorial/first-steps",
+     "tutorial/first-steps"
+    ]
+   }
+  },
+  {
+   "q": "How do I convert a model to JSON-compatible types like turning datetime into str?",
+   "relevant": [
+    "tutorial/encoder"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/extra-data-types"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/body-nested-models"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/extra-data-types"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/encoder",
+     "tutorial/encoder",
+     "tutorial/body-updates",
+     "tutorial/encoder",
+     "tutorial/body-updates"
+    ]
+   }
+  },
+  {
+   "q": "Can I use UUID or datetime as parameter types?",
+   "relevant": [
+    "tutorial/extra-data-types"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/extra-data-types",
+     "tutorial/extra-data-types",
+     "tutorial/extra-data-types",
+     "tutorial/query-params-str-validations",
+     "tutorial/body-nested-models"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/extra-data-types",
+     "tutorial/extra-data-types",
+     "tutorial/query-param-models",
+     "tutorial/encoder",
+     "tutorial/query-param-models"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/extra-data-types",
+     "tutorial/extra-data-types",
+     "tutorial/extra-data-types",
+     "tutorial/encoder",
+     "tutorial/query-param-models"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/extra-data-types",
+     "tutorial/extra-data-types",
+     "tutorial/extra-data-types",
+     "tutorial/query-param-models",
+     "tutorial/query-params-str-validations"
+    ]
+   }
+  },
+  {
+   "q": "How do I reduce duplication between related models with inheritance?",
+   "relevant": [
+    "tutorial/extra-models"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/extra-models",
+     "tutorial/extra-models",
+     "tutorial/sql-databases",
+     "tutorial/header-param-models",
+     "tutorial/query-param-models"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/sql-databases",
+     "tutorial/extra-models",
+     "tutorial/extra-models",
+     "tutorial/extra-models",
+     "tutorial/sql-databases"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/extra-models",
+     "tutorial/sql-databases",
+     "tutorial/extra-models",
+     "tutorial/extra-models",
+     "tutorial/header-param-models"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/extra-models",
+     "tutorial/extra-models",
+     "tutorial/sql-databases",
+     "tutorial/extra-models",
+     "tutorial/header-param-models"
+    ]
+   }
+  },
+  {
+   "q": "What is the simplest possible FastAPI application?",
+   "relevant": [
+    "tutorial/first-steps"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/static-files",
+     "tutorial/first-steps",
+     "tutorial/sql-databases",
+     "advanced/websockets",
+     "tutorial/first-steps"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/index",
+     "tutorial/first-steps",
+     "tutorial/first-steps",
+     "tutorial/first-steps",
+     "tutorial/first-steps"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/first-steps",
+     "advanced/sub-applications",
+     "tutorial/index",
+     "tutorial/static-files",
+     "tutorial/first-steps"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/first-steps",
+     "tutorial/testing",
+     "tutorial/first-steps",
+     "tutorial/testing",
+     "tutorial/first-steps"
+    ]
+   }
+  },
+  {
+   "q": "How do I serve a frontend with FastAPI?",
+   "relevant": [
+    "tutorial/frontend"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/static-files"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 0,
+    "mrr": 0.143,
+    "top5": [
+     "tutorial/index",
+     "tutorial/first-steps",
+     "tutorial/first-steps",
+     "tutorial/first-steps",
+     "tutorial/first-steps"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/frontend"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/frontend"
+    ]
+   }
+  },
+  {
+   "q": "How do I return a custom error response for missing items?",
+   "relevant": [
+    "tutorial/handling-errors"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/frontend",
+     "tutorial/handling-errors",
+     "tutorial/testing",
+     "advanced/middleware",
+     "tutorial/handling-errors"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/handling-errors",
+     "tutorial/handling-errors",
+     "tutorial/handling-errors",
+     "tutorial/handling-errors",
+     "tutorial/handling-errors"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/handling-errors",
+     "tutorial/handling-errors",
+     "tutorial/handling-errors",
+     "tutorial/handling-errors",
+     "tutorial/handling-errors"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/handling-errors",
+     "tutorial/handling-errors",
+     "advanced/additional-status-codes",
+     "tutorial/handling-errors",
+     "tutorial/handling-errors"
+    ]
+   }
+  },
+  {
+   "q": "How do I validate headers with a Pydantic model?",
+   "relevant": [
+    "tutorial/header-param-models"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.333,
+    "top5": [
+     "tutorial/testing",
+     "advanced/response-headers",
+     "tutorial/header-param-models",
+     "tutorial/header-param-models",
+     "advanced/response-headers"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/header-param-models",
+     "tutorial/body-fields",
+     "tutorial/header-param-models",
+     "tutorial/path-params",
+     "tutorial/body"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/header-param-models",
+     "tutorial/header-param-models",
+     "tutorial/header-param-models",
+     "tutorial/header-param-models",
+     "tutorial/header-param-models"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/header-param-models",
+     "tutorial/header-param-models",
+     "tutorial/header-param-models",
+     "tutorial/header-param-models",
+     "tutorial/header-param-models"
+    ]
+   }
+  },
+  {
+   "q": "How do I convert underscores to hyphens in header parameters?",
+   "relevant": [
+    "tutorial/header-params"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.333,
+    "top5": [
+     "tutorial/header-param-models",
+     "tutorial/header-param-models",
+     "tutorial/header-params",
+     "tutorial/header-params",
+     "tutorial/header-params"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/header-param-models",
+     "tutorial/header-params",
+     "tutorial/header-param-models",
+     "tutorial/header-params",
+     "tutorial/header-param-models"
+    ]
+   },
+   "hybrid": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/header-param-models",
+     "tutorial/header-params",
+     "tutorial/header-param-models",
+     "tutorial/header-params",
+     "tutorial/header-param-models"
+    ]
+   },
+   "rerank": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/header-param-models",
+     "tutorial/header-params",
+     "tutorial/header-param-models",
+     "tutorial/header-params",
+     "tutorial/header-params"
+    ]
+   }
+  },
+  {
+   "q": "How do I change the title and description shown in the API docs?",
+   "relevant": [
+    "tutorial/metadata"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/body",
+     "tutorial/metadata",
+     "advanced/openapi-callbacks",
+     "tutorial/metadata",
+     "tutorial/metadata"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/metadata",
+     "tutorial/metadata",
+     "tutorial/first-steps",
+     "tutorial/first-steps",
+     "tutorial/metadata"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/metadata",
+     "tutorial/metadata",
+     "tutorial/metadata",
+     "tutorial/body",
+     "tutorial/metadata"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/metadata",
+     "tutorial/metadata",
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/metadata",
+     "tutorial/metadata"
+    ]
+   }
+  },
+  {
+   "q": "How do I add middleware that runs before and after each request?",
+   "relevant": [
+    "tutorial/middleware"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/middleware",
+     "tutorial/middleware",
+     "tutorial/middleware",
+     "advanced/middleware",
+     "tutorial/middleware"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/middleware",
+     "tutorial/middleware",
+     "advanced/middleware",
+     "tutorial/middleware",
+     "advanced/middleware"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/middleware",
+     "tutorial/middleware",
+     "tutorial/middleware",
+     "advanced/middleware",
+     "tutorial/middleware"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/middleware",
+     "tutorial/middleware",
+     "tutorial/middleware",
+     "tutorial/middleware",
+     "advanced/middleware"
+    ]
+   }
+  },
+  {
+   "q": "How do I mark a path operation as deprecated in the docs?",
+   "relevant": [
+    "tutorial/path-operation-configuration"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/path-operation-configuration",
+     "tutorial/query-params-str-validations",
+     "advanced/openapi-callbacks",
+     "tutorial/query-params-str-validations",
+     "tutorial/background-tasks"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/path-operation-configuration",
+     "tutorial/path-operation-configuration",
+     "tutorial/path-operation-configuration",
+     "tutorial/first-steps",
+     "tutorial/path-params"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/path-operation-configuration",
+     "tutorial/path-params",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/path-operation-configuration"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/path-operation-configuration",
+     "tutorial/metadata",
+     "tutorial/query-params-str-validations",
+     "advanced/openapi-callbacks",
+     "advanced/path-operation-advanced-configuration"
+    ]
+   }
+  },
+  {
+   "q": "How do I enforce that a path parameter is greater than or equal to a value?",
+   "relevant": [
+    "tutorial/path-params-numeric-validations"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/query-params-str-validations"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params",
+     "tutorial/path-params",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-operation-configuration"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params-numeric-validations"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params",
+     "tutorial/path-params",
+     "tutorial/query-params"
+    ]
+   }
+  },
+  {
+   "q": "How do I declare a path parameter with a fixed set of allowed values?",
+   "relevant": [
+    "tutorial/path-params"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 0,
+    "mrr": 0.167,
+    "top5": [
+     "tutorial/query-params",
+     "tutorial/background-tasks",
+     "tutorial/query-params-str-validations",
+     "advanced/response-headers",
+     "advanced/middleware"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params",
+     "tutorial/path-params",
+     "tutorial/path-operation-configuration",
+     "tutorial/path-operation-configuration"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/path-params",
+     "tutorial/query-params",
+     "tutorial/path-params",
+     "tutorial/path-params",
+     "tutorial/path-params-numeric-validations"
+    ]
+   },
+   "rerank": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.25,
+    "top5": [
+     "tutorial/query-params",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/path-params",
+     "tutorial/path-params"
+    ]
+   }
+  },
+  {
+   "q": "How do I forbid extra query parameters using a model?",
+   "relevant": [
+    "tutorial/query-param-models"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/query-param-models",
+     "tutorial/query-param-models",
+     "tutorial/request-form-models"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-param-models",
+     "tutorial/query-param-models",
+     "tutorial/query-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/query-param-models"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-param-models",
+     "tutorial/query-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/query-param-models",
+     "tutorial/query-param-models"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-param-models",
+     "tutorial/header-param-models",
+     "tutorial/cookie-param-models",
+     "tutorial/query-param-models",
+     "tutorial/header-param-models"
+    ]
+   }
+  },
+  {
+   "q": "How do I validate query string length and use regular expressions?",
+   "relevant": [
+    "tutorial/query-params-str-validations"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations"
+    ]
+   }
+  },
+  {
+   "q": "How do I make a query parameter required?",
+   "relevant": [
+    "tutorial/query-params"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-params",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-param-models",
+     "tutorial/query-params-str-validations"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-params",
+     "tutorial/query-param-models",
+     "tutorial/query-params",
+     "tutorial/header-params",
+     "tutorial/query-param-models"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-params",
+     "tutorial/query-params",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/query-params",
+     "tutorial/query-params-str-validations",
+     "tutorial/query-params-str-validations",
+     "tutorial/path-params-numeric-validations",
+     "tutorial/body-multiple-params"
+    ]
+   }
+  },
+  {
+   "q": "How do I handle file uploads?",
+   "relevant": [
+    "tutorial/request-files"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "advanced/middleware",
+     "tutorial/request-files",
+     "tutorial/middleware",
+     "tutorial/request-files",
+     "tutorial/background-tasks"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "advanced/middleware"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files"
+    ]
+   }
+  },
+  {
+   "q": "How do I define form fields with a Pydantic model?",
+   "relevant": [
+    "tutorial/request-form-models"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-form-models",
+     "tutorial/request-form-models",
+     "tutorial/request-form-models",
+     "tutorial/request-form-models",
+     "tutorial/request-forms-and-files"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-form-models",
+     "tutorial/request-form-models",
+     "tutorial/body-fields",
+     "tutorial/request-form-models",
+     "tutorial/request-form-models"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-form-models",
+     "tutorial/request-form-models",
+     "tutorial/request-form-models",
+     "tutorial/request-form-models",
+     "tutorial/request-form-models"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-form-models",
+     "tutorial/request-form-models",
+     "tutorial/request-form-models",
+     "tutorial/request-forms",
+     "tutorial/request-form-models"
+    ]
+   }
+  },
+  {
+   "q": "How do I accept both form data and files in the same request?",
+   "relevant": [
+    "tutorial/request-forms-and-files"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-forms-and-files",
+     "tutorial/request-forms-and-files",
+     "tutorial/request-files",
+     "tutorial/request-forms",
+     "tutorial/request-files"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-forms-and-files",
+     "tutorial/request-forms-and-files",
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-forms-and-files",
+     "tutorial/request-forms-and-files",
+     "tutorial/request-files",
+     "tutorial/request-files",
+     "tutorial/request-files"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-forms-and-files",
+     "tutorial/request-files",
+     "tutorial/request-forms-and-files",
+     "tutorial/request-files",
+     "tutorial/request-files"
+    ]
+   }
+  },
+  {
+   "q": "How do I receive form data instead of JSON?",
+   "relevant": [
+    "tutorial/request-forms"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-forms",
+     "tutorial/request-forms",
+     "tutorial/testing",
+     "tutorial/request-files",
+     "tutorial/request-forms-and-files"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-forms",
+     "tutorial/request-files",
+     "tutorial/request-forms",
+     "tutorial/body",
+     "tutorial/request-forms"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/request-forms",
+     "tutorial/request-forms",
+     "tutorial/request-files",
+     "tutorial/request-form-models",
+     "tutorial/request-forms"
+    ]
+   },
+   "rerank": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/request-files",
+     "tutorial/request-forms",
+     "tutorial/request-forms",
+     "tutorial/request-forms-and-files",
+     "tutorial/stream-json-lines"
+    ]
+   }
+  },
+  {
+   "q": "How do I filter the response to only include declared fields?",
+   "relevant": [
+    "tutorial/response-model"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "tutorial/bigger-applications",
+     "tutorial/request-form-models"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "tutorial/response-model"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "tutorial/response-model"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "tutorial/response-model",
+     "advanced/response-headers",
+     "tutorial/response-model"
+    ]
+   }
+  },
+  {
+   "q": "How do I return a 201 status code on creation?",
+   "relevant": [
+    "tutorial/response-status-code"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/response-status-code",
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes",
+     "tutorial/response-status-code",
+     "tutorial/path-operation-configuration"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/response-status-code",
+     "advanced/additional-status-codes",
+     "tutorial/response-status-code",
+     "advanced/additional-status-codes",
+     "tutorial/response-status-code"
+    ]
+   },
+   "hybrid": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "advanced/additional-status-codes",
+     "tutorial/response-status-code",
+     "advanced/additional-status-codes",
+     "tutorial/response-status-code",
+     "tutorial/response-status-code"
+    ]
+   },
+   "rerank": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.333,
+    "top5": [
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes",
+     "tutorial/response-status-code",
+     "tutorial/response-status-code",
+     "tutorial/response-status-code"
+    ]
+   }
+  },
+  {
+   "q": "How do I add an example to the request body schema?",
+   "relevant": [
+    "tutorial/schema-extra-example"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 0,
+    "mrr": 0.167,
+    "top5": [
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/openapi-callbacks",
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/body-fields"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/schema-extra-example",
+     "tutorial/body-multiple-params",
+     "tutorial/body",
+     "tutorial/schema-extra-example",
+     "tutorial/body"
+    ]
+   },
+   "hybrid": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.25,
+    "top5": [
+     "tutorial/body-multiple-params",
+     "tutorial/body-multiple-params",
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/schema-extra-example",
+     "tutorial/body-fields"
+    ]
+   },
+   "rerank": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.333,
+    "top5": [
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/body-multiple-params",
+     "tutorial/schema-extra-example",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration"
+    ]
+   }
+  },
+  {
+   "q": "How do I stream server-sent events to the browser?",
+   "relevant": [
+    "tutorial/server-sent-events"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/server-sent-events",
+     "tutorial/stream-json-lines",
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events",
+     "tutorial/stream-json-lines",
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/server-sent-events",
+     "tutorial/stream-json-lines",
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events",
+     "tutorial/server-sent-events"
+    ]
+   }
+  },
+  {
+   "q": "How do I use SQLModel with a SQL database?",
+   "relevant": [
+    "tutorial/sql-databases"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases",
+     "tutorial/sql-databases"
+    ]
+   }
+  },
+  {
+   "q": "How do I serve static files?",
+   "relevant": [
+    "tutorial/static-files"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/static-files",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/static-files",
+     "tutorial/static-files"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/static-files",
+     "tutorial/static-files",
+     "tutorial/static-files",
+     "tutorial/static-files",
+     "tutorial/frontend"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/static-files",
+     "tutorial/static-files",
+     "tutorial/frontend",
+     "tutorial/static-files",
+     "tutorial/static-files"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/static-files",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "tutorial/static-files"
+    ]
+   }
+  },
+  {
+   "q": "How do I stream JSON lines one object at a time?",
+   "relevant": [
+    "tutorial/stream-json-lines"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines",
+     "advanced/settings",
+     "tutorial/stream-json-lines"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/stream-json-lines",
+     "tutorial/server-sent-events",
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines",
+     "tutorial/stream-json-lines"
+    ]
+   }
+  },
+  {
+   "q": "How do I write tests for my FastAPI app?",
+   "relevant": [
+    "tutorial/testing"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/testing",
+     "tutorial/background-tasks",
+     "tutorial/extra-models",
+     "tutorial/background-tasks",
+     "tutorial/testing"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/testing",
+     "tutorial/testing",
+     "tutorial/first-steps",
+     "tutorial/index",
+     "tutorial/testing"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/testing",
+     "tutorial/testing",
+     "tutorial/testing",
+     "tutorial/testing",
+     "tutorial/first-steps"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/testing",
+     "tutorial/testing",
+     "tutorial/testing",
+     "tutorial/testing",
+     "tutorial/testing"
+    ]
+   }
+  },
+  {
+   "q": "How do I return a different status code than the default with an additional response?",
+   "relevant": [
+    "advanced/additional-status-codes"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/response-status-code",
+     "advanced/additional-status-codes",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/response-status-code",
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes",
+     "tutorial/response-status-code"
+    ]
+   },
+   "hybrid": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/response-status-code",
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes",
+     "advanced/additional-status-codes",
+     "tutorial/response-status-code",
+     "advanced/additional-status-codes"
+    ]
+   }
+  },
+  {
+   "q": "How do I add HTTP or HTTPS proxy support or change available middleware?",
+   "relevant": [
+    "advanced/middleware"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/middleware",
+     "tutorial/cors",
+     "community-mirror/deployment-notes",
+     "tutorial/middleware",
+     "advanced/middleware"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/middleware",
+     "advanced/middleware",
+     "tutorial/frontend",
+     "advanced/middleware",
+     "tutorial/middleware"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/middleware",
+     "advanced/middleware",
+     "tutorial/frontend",
+     "advanced/middleware",
+     "advanced/middleware"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/middleware",
+     "tutorial/middleware",
+     "tutorial/middleware",
+     "tutorial/cors",
+     "tutorial/middleware"
+    ]
+   }
+  },
+  {
+   "q": "How do I document callbacks that my API will make to the client?",
+   "relevant": [
+    "advanced/openapi-callbacks"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "tutorial/testing"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks",
+     "advanced/openapi-callbacks"
+    ]
+   }
+  },
+  {
+   "q": "How do I set a custom operationId for the OpenAPI schema?",
+   "relevant": [
+    "advanced/path-operation-advanced-configuration"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration"
+    ]
+   },
+   "dense": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.5,
+    "top5": [
+     "tutorial/first-steps",
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/first-steps",
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/body-fields"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/first-steps",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration",
+     "advanced/path-operation-advanced-configuration",
+     "tutorial/metadata",
+     "advanced/path-operation-advanced-configuration"
+    ]
+   }
+  },
+  {
+   "q": "How do I set a custom header on the response?",
+   "relevant": [
+    "advanced/response-headers"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 0,
+    "mrr": 0.1,
+    "top5": [
+     "tutorial/testing",
+     "tutorial/bigger-applications",
+     "advanced/middleware",
+     "tutorial/server-sent-events",
+     "tutorial/bigger-applications"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/response-headers",
+     "advanced/response-headers",
+     "advanced/response-headers",
+     "advanced/response-headers",
+     "tutorial/handling-errors"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/response-headers",
+     "tutorial/handling-errors",
+     "tutorial/header-params",
+     "tutorial/middleware",
+     "tutorial/header-params"
+    ]
+   },
+   "rerank": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.333,
+    "top5": [
+     "tutorial/middleware",
+     "tutorial/handling-errors",
+     "advanced/response-headers",
+     "tutorial/bigger-applications",
+     "tutorial/middleware"
+    ]
+   }
+  },
+  {
+   "q": "How do I manage configuration with environment variables?",
+   "relevant": [
+    "advanced/settings"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/settings",
+     "advanced/settings",
+     "advanced/settings",
+     "advanced/settings",
+     "advanced/settings"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/settings",
+     "advanced/settings",
+     "advanced/settings",
+     "advanced/settings",
+     "advanced/settings"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/settings",
+     "advanced/settings",
+     "advanced/settings",
+     "advanced/settings",
+     "advanced/settings"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/settings",
+     "advanced/settings",
+     "tutorial/frontend",
+     "tutorial/frontend",
+     "advanced/settings"
+    ]
+   }
+  },
+  {
+   "q": "How do I mount a sub application inside my main app?",
+   "relevant": [
+    "advanced/sub-applications"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "advanced/sub-applications",
+     "tutorial/static-files"
+    ]
+   }
+  },
+  {
+   "q": "How do I override dependencies in tests?",
+   "relevant": [
+    "advanced/testing-dependencies"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "tutorial/bigger-applications"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/testing-dependencies",
+     "advanced/settings"
+    ]
+   }
+  },
+  {
+   "q": "How do I handle a WebSocket connection?",
+   "relevant": [
+    "advanced/websockets"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/middleware",
+     "tutorial/middleware",
+     "advanced/websockets"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets"
+    ]
+   }
+  },
+  {
+   "q": "my users keep sending requests from their react app on another origin and the browser blocks them",
+   "relevant": [
+    "tutorial/cors"
+   ],
+   "bm25": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cors",
+     "advanced/response-headers",
+     "tutorial/cors",
+     "tutorial/middleware",
+     "tutorial/frontend"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cors",
+     "tutorial/cors",
+     "tutorial/cors",
+     "tutorial/cors",
+     "tutorial/cors"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cors",
+     "tutorial/cors",
+     "advanced/response-headers",
+     "tutorial/cors",
+     "tutorial/cors"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/cors",
+     "tutorial/cors",
+     "tutorial/cors",
+     "tutorial/cors",
+     "advanced/websockets"
+    ]
+   }
+  },
+  {
+   "q": "I want a job to keep running after I send the reply to the client",
+   "relevant": [
+    "tutorial/background-tasks"
+   ],
+   "bm25": {
+    "hit1": 0,
+    "hit5": 1,
+    "mrr": 0.2,
+    "top5": [
+     "tutorial/stream-json-lines",
+     "tutorial/server-sent-events",
+     "tutorial/schema-extra-example",
+     "advanced/websockets",
+     "tutorial/background-tasks"
+    ]
+   },
+   "dense": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/background-tasks",
+     "advanced/websockets",
+     "advanced/websockets",
+     "advanced/websockets",
+     "tutorial/server-sent-events"
+    ]
+   },
+   "hybrid": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/background-tasks",
+     "tutorial/server-sent-events",
+     "advanced/websockets",
+     "tutorial/stream-json-lines",
+     "tutorial/server-sent-events"
+    ]
+   },
+   "rerank": {
+    "hit1": 1,
+    "hit5": 1,
+    "mrr": 1,
+    "top5": [
+     "tutorial/background-tasks",
+     "tutorial/body",
+     "tutorial/stream-json-lines",
+     "tutorial/header-param-models",
+     "advanced/websockets"
+    ]
+   }
+  }
+ ]
+}

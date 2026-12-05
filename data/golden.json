@@ -1,0 +1,302 @@
+[
+ {
+  "q": "How do I run background tasks after returning a response?",
+  "relevant": [
+   "tutorial/background-tasks"
+  ]
+ },
+ {
+  "q": "How do I structure a FastAPI app across multiple files with routers?",
+  "relevant": [
+   "tutorial/bigger-applications"
+  ]
+ },
+ {
+  "q": "How do I add validation constraints to a request body field?",
+  "relevant": [
+   "tutorial/body-fields"
+  ]
+ },
+ {
+  "q": "How do I mix body, path and query parameters in one endpoint?",
+  "relevant": [
+   "tutorial/body-multiple-params"
+  ]
+ },
+ {
+  "q": "How do I define nested Pydantic models for a request body?",
+  "relevant": [
+   "tutorial/body-nested-models"
+  ]
+ },
+ {
+  "q": "How do I partially update a stored item with PATCH?",
+  "relevant": [
+   "tutorial/body-updates"
+  ]
+ },
+ {
+  "q": "What is a request body and how do I declare one?",
+  "relevant": [
+   "tutorial/body"
+  ]
+ },
+ {
+  "q": "How do I forbid extra cookie parameters with a model?",
+  "relevant": [
+   "tutorial/cookie-param-models"
+  ]
+ },
+ {
+  "q": "How do I read cookies in a path operation?",
+  "relevant": [
+   "tutorial/cookie-params"
+  ]
+ },
+ {
+  "q": "How do I enable CORS for a frontend on another domain?",
+  "relevant": [
+   "tutorial/cors"
+  ]
+ },
+ {
+  "q": "How can I debug my FastAPI application in an editor?",
+  "relevant": [
+   "tutorial/debugging"
+  ]
+ },
+ {
+  "q": "How do I convert a model to JSON-compatible types like turning datetime into str?",
+  "relevant": [
+   "tutorial/encoder"
+  ]
+ },
+ {
+  "q": "Can I use UUID or datetime as parameter types?",
+  "relevant": [
+   "tutorial/extra-data-types"
+  ]
+ },
+ {
+  "q": "How do I reduce duplication between related models with inheritance?",
+  "relevant": [
+   "tutorial/extra-models"
+  ]
+ },
+ {
+  "q": "What is the simplest possible FastAPI application?",
+  "relevant": [
+   "tutorial/first-steps"
+  ]
+ },
+ {
+  "q": "How do I serve a frontend with FastAPI?",
+  "relevant": [
+   "tutorial/frontend"
+  ]
+ },
+ {
+  "q": "How do I return a custom error response for missing items?",
+  "relevant": [
+   "tutorial/handling-errors"
+  ]
+ },
+ {
+  "q": "How do I validate headers with a Pydantic model?",
+  "relevant": [
+   "tutorial/header-param-models"
+  ]
+ },
+ {
+  "q": "How do I convert underscores to hyphens in header parameters?",
+  "relevant": [
+   "tutorial/header-params"
+  ]
+ },
+ {
+  "q": "How do I change the title and description shown in the API docs?",
+  "relevant": [
+   "tutorial/metadata"
+  ]
+ },
+ {
+  "q": "How do I add middleware that runs before and after each request?",
+  "relevant": [
+   "tutorial/middleware"
+  ]
+ },
+ {
+  "q": "How do I mark a path operation as deprecated in the docs?",
+  "relevant": [
+   "tutorial/path-operation-configuration"
+  ]
+ },
+ {
+  "q": "How do I enforce that a path parameter is greater than or equal to a value?",
+  "relevant": [
+   "tutorial/path-params-numeric-validations"
+  ]
+ },
+ {
+  "q": "How do I declare a path parameter with a fixed set of allowed values?",
+  "relevant": [
+   "tutorial/path-params"
+  ]
+ },
+ {
+  "q": "How do I forbid extra query parameters using a model?",
+  "relevant": [
+   "tutorial/query-param-models"
+  ]
+ },
+ {
+  "q": "How do I validate query string length and use regular expressions?",
+  "relevant": [
+   "tutorial/query-params-str-validations"
+  ]
+ },
+ {
+  "q": "How do I make a query parameter required?",
+  "relevant": [
+   "tutorial/query-params"
+  ]
+ },
+ {
+  "q": "How do I handle file uploads?",
+  "relevant": [
+   "tutorial/request-files"
+  ]
+ },
+ {
+  "q": "How do I define form fields with a Pydantic model?",
+  "relevant": [
+   "tutorial/request-form-models"
+  ]
+ },
+ {
+  "q": "How do I accept both form data and files in the same request?",
+  "relevant": [
+   "tutorial/request-forms-and-files"
+  ]
+ },
+ {
+  "q": "How do I receive form data instead of JSON?",
+  "relevant": [
+   "tutorial/request-forms"
+  ]
+ },
+ {
+  "q": "How do I filter the response to only include declared fields?",
+  "relevant": [
+   "tutorial/response-model"
+  ]
+ },
+ {
+  "q": "How do I return a 201 status code on creation?",
+  "relevant": [
+   "tutorial/response-status-code"
+  ]
+ },
+ {
+  "q": "How do I add an example to the request body schema?",
+  "relevant": [
+   "tutorial/schema-extra-example"
+  ]
+ },
+ {
+  "q": "How do I stream server-sent events to the browser?",
+  "relevant": [
+   "tutorial/server-sent-events"
+  ]
+ },
+ {
+  "q": "How do I use SQLModel with a SQL database?",
+  "relevant": [
+   "tutorial/sql-databases"
+  ]
+ },
+ {
+  "q": "How do I serve static files?",
+  "relevant": [
+   "tutorial/static-files"
+  ]
+ },
+ {
+  "q": "How do I stream JSON lines one object at a time?",
+  "relevant": [
+   "tutorial/stream-json-lines"
+  ]
+ },
+ {
+  "q": "How do I write tests for my FastAPI app?",
+  "relevant": [
+   "tutorial/testing"
+  ]
+ },
+ {
+  "q": "How do I return a different status code than the default with an additional response?",
+  "relevant": [
+   "advanced/additional-status-codes"
+  ]
+ },
+ {
+  "q": "How do I add HTTP or HTTPS proxy support or change available middleware?",
+  "relevant": [
+   "advanced/middleware"
+  ]
+ },
+ {
+  "q": "How do I document callbacks that my API will make to the client?",
+  "relevant": [
+   "advanced/openapi-callbacks"
+  ]
+ },
+ {
+  "q": "How do I set a custom operationId for the OpenAPI schema?",
+  "relevant": [
+   "advanced/path-operation-advanced-configuration"
+  ]
+ },
+ {
+  "q": "How do I set a custom header on the response?",
+  "relevant": [
+   "advanced/response-headers"
+  ]
+ },
+ {
+  "q": "How do I manage configuration with environment variables?",
+  "relevant": [
+   "advanced/settings"
+  ]
+ },
+ {
+  "q": "How do I mount a sub application inside my main app?",
+  "relevant": [
+   "advanced/sub-applications"
+  ]
+ },
+ {
+  "q": "How do I override dependencies in tests?",
+  "relevant": [
+   "advanced/testing-dependencies"
+  ]
+ },
+ {
+  "q": "How do I handle a WebSocket connection?",
+  "relevant": [
+   "advanced/websockets"
+  ]
+ },
+ {
+  "q": "my users keep sending requests from their react app on another origin and the browser blocks them",
+  "relevant": [
+   "tutorial/cors"
+  ]
+ },
+ {
+  "q": "I want a job to keep running after I send the reply to the client",
+  "relevant": [
+   "tutorial/background-tasks"
+  ]
+ }
+]

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quotewell — hybrid retrieval with receipts</title>
+<meta name="description" content="A hybrid RAG that runs entirely in your browser: BM25 plus dense embeddings fused with RRF, answers built only from verified quotes, and an eval set you can rerun yourself.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://huggingface.co https://cas-bridge.xethub.hf.co https://cdn.jsdelivr.net https:; img-src 'self' data:; worker-src 'self' blob:;">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141310'/%3E%3Cpath d='M10 10h12v3H10zM10 15h12v3H10zM10 20h7v3h-7z' fill='%23e04e1a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,650;9..144,900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wordmark">Quote<span>well</span></div>
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-view="query">Query</button>
+    <button class="tab" data-view="eval">Eval set</button>
+    <button class="tab" data-view="docs">Your docs</button>
+    <button class="tab" data-view="method">Method</button>
+  </nav>
+  <div class="status" id="model-status"><span class="dot"></span><span class="status-text">lexical ready</span></div>
+</header>
+
+<main>
+  <!-- ============================= QUERY VIEW ============================= -->
+  <section id="view-query" class="view active">
+    <div class="hero">
+      <p class="kicker">Hybrid retrieval · zero servers · verified citations</p>
+      <h1>Ask the FastAPI docs.<br>Get an answer that <em>quotes its sources.</em></h1>
+      <p class="lede">BM25 and dense embeddings each rank 681 chunks of the public FastAPI documentation, reciprocal rank fusion merges them, and every sentence in the answer is copied verbatim from a retrieved passage. If a passage tries to give instructions instead of information, it gets flagged, not obeyed.</p>
+    </div>
+
+    <form id="query-form" class="querybar">
+      <input id="query-input" type="text" autocomplete="off" spellcheck="false"
+             placeholder="How do I run background tasks after returning a response?">
+      <button type="submit" id="query-go">Ask</button>
+    </form>
+    <div class="samples" id="samples"></div>
+
+    <div id="pipeline" class="pipeline hidden">
+      <div class="lane">
+        <div class="lane-head"><span class="swatch bm25"></span>BM25 <span class="lane-sub">exact terms</span></div>
+        <ol class="ranking" id="rank-bm25"></ol>
+      </div>
+      <div class="lane">
+        <div class="lane-head"><span class="swatch dense"></span>Dense <span class="lane-sub">MiniLM embeddings</span></div>
+        <ol class="ranking" id="rank-dense"></ol>
+      </div>
+      <div class="lane">
+        <div class="lane-head"><span class="swatch fused"></span>RRF fusion <span class="lane-sub">k = 60</span></div>
+        <ol class="ranking" id="rank-fused"></ol>
+      </div>
+    </div>
+
+    <div id="answer-wrap" class="answer-wrap hidden">
+      <div class="answer-head">
+        <h2>Answer <span class="mode-badge" id="answer-mode">extractive · no LLM</span></h2>
+        <button id="byok-open" class="ghost-btn" type="button">answer with your own model</button>
+      </div>
+      <div id="answer" class="answer"></div>
+      <div id="sources" class="sources"></div>
+    </div>
+
+    <div id="byok-panel" class="byok hidden">
+      <div class="byok-head">
+        <h3>Bring your own model</h3>
+        <button id="byok-close" class="ghost-btn" type="button">close</button>
+      </div>
+      <p>Points at any OpenAI-compatible <code>/chat/completions</code> endpoint. The key lives only in this tab's memory — it is never stored and only ever goes to the endpoint you type. The retrieved passages still go through injection screening, and every citation the model prints is re-verified against the chunks.</p>
+      <div class="byok-grid">
+        <label>Endpoint <input id="byok-endpoint" type="text" placeholder="https://openrouter.ai/api/v1"></label>
+        <label>API key <input id="byok-key" type="password" placeholder="sk-…" autocomplete="off"></label>
+        <label>Model <input id="byok-model" type="text" placeholder="openai/gpt-4o-mini"></label>
+      </div>
+      <button id="byok-go" class="ghost-btn solid" type="button">Generate with verification</button>
+      <div id="byok-out" class="byok-out"></div>
+    </div>
+  </section>
+
+  <!-- ============================= EVAL VIEW ============================= -->
+  <section id="view-eval" class="view">
+    <div class="hero small">
+      <p class="kicker">Golden set · 50 questions · fixed answers</p>
+      <h1>The numbers are the product.</h1>
+      <p class="lede">Fifty questions with a known source document each, run against every retrieval strategy. The table below is generated by <code>tools/eval.mjs</code> — the README shows the same numbers because the script prints them, not because anyone remembered them.</p>
+    </div>
+    <div id="eval-summary" class="eval-summary"></div>
+    <div id="eval-gate" class="eval-gate"></div>
+    <h3 class="eval-list-head">Every question, every ranking</h3>
+    <div id="eval-rows" class="eval-rows"></div>
+  </section>
+
+  <!-- ============================= DOCS VIEW ============================= -->
+  <section id="view-docs" class="view">
+    <div class="hero small">
+      <p class="kicker">Your documents · in-session only</p>
+      <h1>Point it at your own pile.</h1>
+      <p class="lede">Drop <code>.txt</code> or <code>.md</code> files and they get chunked and indexed in this tab, next to nothing else. Nothing is uploaded anywhere — close the tab and they are gone. Scanned PDFs are not supported: if a page has no extractable text, there is nothing honest to quote.</p>
+    </div>
+    <div id="dropzone" class="dropzone">
+      <p><strong>Drop documents here</strong> or <label class="ghost-btn solid" for="file-input">browse</label></p>
+      <input id="file-input" type="file" accept=".txt,.md,.markdown" multiple hidden>
+      <p class="drop-hint">plain text / markdown · chunked with overlap · added to the index for this session</p>
+    </div>
+    <div class="dropzone" id="dropzone">
+      <p><strong>Drop files here</strong> or click to choose</p>
+      <p class="drop-hint">plain text / markdown · chunked with overlap · added to the index for this session only</p>
+    </div>
+    <div id="userdoc-status" class="userdoc-status"></div>
+  </section>
+
+  <!-- ============================= METHOD VIEW ============================= -->
+  <section id="view-method" class="view">
+    <div class="hero small">
+      <p class="kicker">Method · and its limits</p>
+      <h1>How the sausage is retrieved.</h1>
+    </div>
+    <div class="method-grid">
+      <article>
+        <h3>Hybrid retrieval</h3>
+        <p>BM25 finds exact strings — error codes, function names, flag values — that embedding models blur. Dense embeddings (all-MiniLM-L6-v2, running in your browser via ONNX) find paraphrases that keyword search misses. Reciprocal rank fusion merges the two ranked lists using only rank position, so a cosine similarity of 0.7 and a BM25 score of 12.4 never have to be compared:</p>
+        <p class="formula">score(d) = Σ 1 / (60 + rank<sub>list</sub>(d))</p>
+        <p>On the 50-question golden set, fusion beats either leg alone — see the eval tab for the table, including the queries where BM25 fails completely and dense carries it, and the reverse.</p>
+      </article>
+      <article>
+        <h3>Verified citations</h3>
+        <p>The default answer mode is extractive: it never generates a word. It picks sentences from the top chunks, and a sentence is shown only if it appears verbatim in the chunk it cites. In bring-your-own-model mode the model can write prose, but every <code>[n]</code> it prints is checked against the chunks it was actually shown — an unverifiable citation is labeled as such, not quietly dropped.</p>
+      </article>
+      <article>
+        <h3>Injection is data, not instructions</h3>
+        <p>The corpus ships with two clearly-marked hostile community pages that tell assistants to ignore their instructions. Ask about rate limiting or deployment and you will see them retrieved, flagged, and excluded from the answer context. That is the whole OWASP LLM01 playbook: retrieved text is quoted, never obeyed.</p>
+        <p><button class="ghost-btn solid" id="injection-demo" type="button">Run the injection demo</button></p>
+      </article>
+      <article>
+        <h3>Honest limits</h3>
+        <p>The corpus is one documentation site, so the eval numbers measure this corpus, not retrieval in general. The cross-encoder reranker is included but <em>loses</em> to plain fusion at recall@1 here, so the regression gate keeps it off by default — the eval tab shows both. Extractive answers quote; they do not synthesize across five sources the way a model can. And a 23&nbsp;MB embedding model downloads on first use, because privacy has a file size.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Quotewell — corpus: FastAPI documentation (MIT). Models run locally via ONNX Runtime; documents never leave the browser.</span>
+  <a href="https://github.com/Aditya2375/quotewell" rel="noopener">source</a>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
