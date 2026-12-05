@@ -4,7 +4,7 @@
 
 **Live demo:** https://aditya2375.github.io/quotewell/
 
-**Headline number:** on a 50-question golden set over the docs, hybrid fusion reaches **recall@5 = 1.00 vs 0.90 for BM25 alone and 0.98 for dense alone** — measured by `tools/eval.mjs`, not remembered.
+**Headline number:** on a 50-question golden set over the docs, hybrid fusion reaches **recall@5 = 1.00 vs 0.90 for BM25 alone and 0.98 for dense alone** — measured by `eval.mjs`, not remembered.
 
 ## Why this exists
 
@@ -52,12 +52,11 @@ python3 -m http.server 8000
 ## Reproduce the eval numbers
 
 ```bash
-cd tools
 npm install
 node eval.mjs
 ```
 
-This re-embeds the corpus, runs all 50 golden questions through BM25, dense, hybrid and hybrid+reranker, and rewrites `data/eval_results.json`:
+This re-embeds the corpus, runs all 50 golden questions through BM25, dense, hybrid and hybrid+reranker, and rewrites `eval_results.json`:
 
 | method | recall@1 | recall@5 | MRR |
 |---|---|---|---|
@@ -86,4 +85,4 @@ Vanilla JS (no build step) · `@xenova/transformers` (ONNX Runtime Web) · all-M
 
 ## License
 
-MIT OR Apache-2.0. The FastAPI documentation in `data/corpus.json` is MIT-licensed by its authors.
+MIT OR Apache-2.0. The FastAPI documentation in corpus.json is MIT-licensed by its authors.

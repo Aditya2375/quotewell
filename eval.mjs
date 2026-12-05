@@ -5,13 +5,13 @@ import { pipeline, env, AutoTokenizer, AutoModelForSequenceClassification } from
 env.allowRemoteModels = true;
 env.localModelPath = "./models/"; // optional: place models here to run offline
 env.remoteHost = "https://huggingface.co";
-import { BM25 } from "../js/bm25.js";
-import { rrf, denseRank, hitAt, mrr } from "../js/fusion.js";
-import { annotateCorpus } from "../js/injection.js";
+import { BM25 } from "./bm25.js";
+import { rrf, denseRank, hitAt, mrr } from "./fusion.js";
+import { annotateCorpus } from "./injection.js";
 import fs from "node:fs";
 
-const corpus = annotateCorpus(JSON.parse(fs.readFileSync("../data/corpus.json", "utf8")));
-const golden = JSON.parse(fs.readFileSync("../data/golden.json", "utf8"));
+const corpus = annotateCorpus(JSON.parse(fs.readFileSync("./corpus.json", "utf8")));
+const golden = JSON.parse(fs.readFileSync("./golden.json", "utf8"));
 
 const EMB_MODEL = "Xenova/all-MiniLM-L6-v2";
 const RERANK_MODEL = "Xenova/ms-marco-MiniLM-L6-v2";
@@ -31,7 +31,7 @@ console.log("embedding corpus (" + corpus.length + " chunks)...");
 const corpusTexts = corpus.map((c) => c.title + " — " + c.section + ". " + c.text);
 const corpusVecs = await embed(corpusTexts);
 fs.writeFileSync(
-  "../data/embeddings.json",
+  "./embeddings.json",
   JSON.stringify(corpusVecs.map((v) => v.map((x) => Math.round(x * 1e5) / 1e5)))
 );
 console.log("embeddings saved");
@@ -89,7 +89,7 @@ for (const k of Object.keys(agg)) {
     mrr: +(agg[k].m / n).toFixed(3),
   };
 }
-fs.writeFileSync("../data/eval_results.json", JSON.stringify({ n, summary, rows }, null, 1));
+fs.writeFileSync("./eval_results.json", JSON.stringify({ n, summary, rows }, null, 1));
 console.log(JSON.stringify(summary, null, 1));
 // regression gate: every query that hybrid answered at rank 1 must keep it under rerank
 const worse = rows.filter((r) => r.hybrid.hit1 === 1 && r.rerank.hit1 === 0).map((r) => r.q);

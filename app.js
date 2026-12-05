@@ -342,5 +342,5 @@ $("#injection-demo").addEventListener("click", () => {
 (async () => {
   await loadCorpus();
   status("lexical ready · embedder loads on first query", false);
-  fetch("data/eval_results.json").then((r) => r.json()).then(renderEval);
+  fetch("eval_results.json").then((r) => r.json()).then(renderEval);
 })();

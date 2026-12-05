@@ -21,8 +21,8 @@ export const store = {
 
 export async function loadCorpus() {
   const [corpus, vecs] = await Promise.all([
-    fetch("data/corpus.json").then((r) => r.json()),
-    fetch("data/embeddings.json").then((r) => r.json()),
+    fetch("corpus.json").then((r) => r.json()),
+    fetch("embeddings.json").then((r) => r.json()),
   ]);
   store.chunks = annotateCorpus(corpus);
   store.vecs = vecs;
