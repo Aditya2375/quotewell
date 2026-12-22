@@ -14,6 +14,10 @@ Most RAG demos are a PDF chatbot that paraphrases whatever a vector store return
 2. **Verified citations.** The default answer is extractive: sentences are copied from retrieved chunks and shown only if they appear verbatim in the chunk they cite. In bring-your-own-model mode an LLM can write the prose, but every `[n]` it prints is checked against the chunks it was actually shown.
 3. **Injection treated as data.** The corpus ships with two clearly-marked hostile "community mirror" pages that tell assistants to ignore their instructions. They get retrieved, flagged, and excluded from the answer context (OWASP LLM01).
 
+## Checks
+
+`node tests/static.mjs` runs offline, with no model and no network: every asset the page references exists, element ids are unique, the eval summary equals the mean of the 50 rows it summarises, the numbers printed on the page match `eval_results.json`, and no private paths ship. CI runs it on Node 20 and 22 plus a syntax check of every module.
+
 ## Architecture
 
 ```
